@@ -1,7 +1,7 @@
 {
   "symbol": "0052",
   "source": "Yahoo Finance history + TWSE MIS GitHub Actions snapshot",
-  "generatedAt": "2026-12-04T13:29:50+08:00",
+  "generatedAt": "2026-12-04T22:39:51+08:00",
   "bars": [
     {
       "date": "2025-12-04",
@@ -1932,12 +1932,20 @@
       "volume": 15199294.0
     },
     {
+      "date": "2026-12-03",
+      "open": 56.5,
+      "high": 57.849998474121094,
+      "low": 56.45000076293945,
+      "close": 57.5,
+      "volume": 17098863.0
+    },
+    {
       "date": "2026-12-04",
       "open": 58.0,
       "high": 58.1,
-      "low": 55.95,
-      "close": 56.0,
-      "volume": 14399.0
+      "low": 55.9,
+      "close": 55.9,
+      "volume": 14898.0
     }
   ]
 }
