@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:23:35+08:00",
+  "generatedAt": "2026-12-12T00:18:13+08:00",
   "rankBy": "tradeValue",
   "description": "Top 20 listed ETFs and top 20 listed stocks by TWSE trade value.",
   "symbols": [
@@ -11,9 +11,9 @@
       "tradeValue": 7899404728.0,
       "snapshotClose": 91.1,
       "rank": 1,
-      "latestClose": 91.1,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 86.15,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00919",
@@ -23,9 +23,9 @@
       "tradeValue": 2592845552.0,
       "snapshotClose": 27.31,
       "rank": 2,
-      "latestClose": 27.31,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 26.49,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "009816",
@@ -35,9 +35,9 @@
       "tradeValue": 1002570472.0,
       "snapshotClose": 13.42,
       "rank": 3,
-      "latestClose": 13.42,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 12.71,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "0056",
@@ -47,9 +47,9 @@
       "tradeValue": 962261768.0,
       "snapshotClose": 46.84,
       "rank": 4,
-      "latestClose": 46.84,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 45.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00918",
@@ -59,9 +59,9 @@
       "tradeValue": 824007946.0,
       "snapshotClose": 29.48,
       "rank": 5,
-      "latestClose": 29.48,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 28.6,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00878",
@@ -71,9 +71,9 @@
       "tradeValue": 781243805.0,
       "snapshotClose": 28.45,
       "rank": 6,
-      "latestClose": 28.45,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 27.5,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "0052",
@@ -83,9 +83,9 @@
       "tradeValue": 698285919.0,
       "snapshotClose": 52.8,
       "rank": 7,
-      "latestClose": 52.8,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 49.72,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00935",
@@ -95,9 +95,9 @@
       "tradeValue": 532744061.0,
       "snapshotClose": 45.19,
       "rank": 8,
-      "latestClose": 45.19,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 41.61,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00929",
@@ -107,9 +107,9 @@
       "tradeValue": 515590886.0,
       "snapshotClose": 23.19,
       "rank": 9,
-      "latestClose": 23.19,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 22.13,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "006208",
@@ -119,9 +119,9 @@
       "tradeValue": 497577451.0,
       "snapshotClose": 205.65,
       "rank": 10,
-      "latestClose": 205.65,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 193.7,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00830",
@@ -131,9 +131,9 @@
       "tradeValue": 465653531.0,
       "snapshotClose": 66.6,
       "rank": 11,
-      "latestClose": 66.6,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 63.55,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00881",
@@ -143,9 +143,9 @@
       "tradeValue": 379666374.0,
       "snapshotClose": 40.1,
       "rank": 12,
-      "latestClose": 40.1,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 37.53,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "0053",
@@ -155,9 +155,9 @@
       "tradeValue": 328689619.0,
       "snapshotClose": 24.88,
       "rank": 13,
-      "latestClose": 24.88,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 23.4,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00927",
@@ -167,9 +167,9 @@
       "tradeValue": 307838893.0,
       "snapshotClose": 28.72,
       "rank": 14,
-      "latestClose": 28.72,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 26.88,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00891",
@@ -179,9 +179,9 @@
       "tradeValue": 241143225.0,
       "snapshotClose": 27.84,
       "rank": 17,
-      "latestClose": 27.84,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 25.95,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00713",
@@ -191,9 +191,9 @@
       "tradeValue": 212996319.0,
       "snapshotClose": 59.9,
       "rank": 18,
-      "latestClose": 59.9,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 59.1,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00662",
@@ -203,9 +203,9 @@
       "tradeValue": 202661857.0,
       "snapshotClose": 22.53,
       "rank": 19,
-      "latestClose": 22.53,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 21.85,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00947",
@@ -215,9 +215,9 @@
       "tradeValue": 202544022.0,
       "snapshotClose": 28.42,
       "rank": 20,
-      "latestClose": 28.42,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 25.95,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00875",
@@ -227,9 +227,9 @@
       "tradeValue": 159713920.0,
       "snapshotClose": 69.0,
       "rank": 21,
-      "latestClose": 69.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 67.05,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "00892",
@@ -239,9 +239,9 @@
       "tradeValue": 150251886.0,
       "snapshotClose": 29.34,
       "rank": 22,
-      "latestClose": 29.34,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 27.24,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2330",
@@ -251,9 +251,9 @@
       "tradeValue": 59964678008.0,
       "snapshotClose": 2110.0,
       "rank": 1,
-      "latestClose": 2110.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 2010.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2454",
@@ -263,9 +263,9 @@
       "tradeValue": 24856079765.0,
       "snapshotClose": 3795.0,
       "rank": 2,
-      "latestClose": 3795.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 3485.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "1303",
@@ -275,9 +275,9 @@
       "tradeValue": 19169510574.0,
       "snapshotClose": 247.0,
       "rank": 3,
-      "latestClose": 247.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 222.5,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "3037",
@@ -287,9 +287,9 @@
       "tradeValue": 18922276855.0,
       "snapshotClose": 671.0,
       "rank": 4,
-      "latestClose": 671.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 604.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "3443",
@@ -299,9 +299,9 @@
       "tradeValue": 17905045285.0,
       "snapshotClose": 6570.0,
       "rank": 5,
-      "latestClose": 6570.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 5915.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2345",
@@ -311,9 +311,9 @@
       "tradeValue": 17365570695.0,
       "snapshotClose": 1685.0,
       "rank": 6,
-      "latestClose": 1685.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 1535.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2383",
@@ -323,9 +323,9 @@
       "tradeValue": 16888716840.0,
       "snapshotClose": 3970.0,
       "rank": 7,
-      "latestClose": 3970.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 3590.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "1802",
@@ -335,9 +335,9 @@
       "tradeValue": 15185499909.0,
       "snapshotClose": 64.6,
       "rank": 8,
-      "latestClose": 64.6,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 59.9,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "3661",
@@ -347,9 +347,9 @@
       "tradeValue": 13441141230.0,
       "snapshotClose": 4160.0,
       "rank": 9,
-      "latestClose": 4160.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 3765.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "8046",
@@ -359,9 +359,9 @@
       "tradeValue": 12541744983.0,
       "snapshotClose": 614.0,
       "rank": 10,
-      "latestClose": 614.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 553.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2368",
@@ -371,9 +371,9 @@
       "tradeValue": 11916178381.0,
       "snapshotClose": 719.0,
       "rank": 11,
-      "latestClose": 719.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 648.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2308",
@@ -383,9 +383,9 @@
       "tradeValue": 11693983570.0,
       "snapshotClose": 1045.0,
       "rank": 12,
-      "latestClose": 1045.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 955.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2408",
@@ -395,9 +395,9 @@
       "tradeValue": 9661602080.0,
       "snapshotClose": 325.0,
       "rank": 13,
-      "latestClose": 325.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 303.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "3189",
@@ -407,9 +407,9 @@
       "tradeValue": 9490332836.0,
       "snapshotClose": 475.0,
       "rank": 14,
-      "latestClose": 475.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 427.5,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2344",
@@ -419,9 +419,9 @@
       "tradeValue": 9124387017.0,
       "snapshotClose": 109.0,
       "rank": 15,
-      "latestClose": 109.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 101.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2327",
@@ -431,9 +431,9 @@
       "tradeValue": 8892047804.0,
       "snapshotClose": 367.5,
       "rank": 16,
-      "latestClose": 367.5,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 331.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2464",
@@ -443,9 +443,9 @@
       "tradeValue": 7335808104.0,
       "snapshotClose": 184.5,
       "rank": 17,
-      "latestClose": 184.5,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 166.5,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "2355",
@@ -455,9 +455,9 @@
       "tradeValue": 7204091238.0,
       "snapshotClose": 66.3,
       "rank": 18,
-      "latestClose": 66.3,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 60.1,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "3653",
@@ -467,9 +467,9 @@
       "tradeValue": 7173538270.0,
       "snapshotClose": 5100.0,
       "rank": 19,
-      "latestClose": 5100.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 4720.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     },
     {
       "symbol": "4958",
@@ -479,9 +479,9 @@
       "tradeValue": 7064871292.0,
       "snapshotClose": 344.0,
       "rank": 20,
-      "latestClose": 344.0,
-      "latestDate": "2026-12-10",
-      "updatedAt": "2026-12-11T06:23:04+08:00"
+      "latestClose": 310.0,
+      "latestDate": "2026-12-11",
+      "updatedAt": "2026-12-12T00:17:41+08:00"
     }
   ]
 }
