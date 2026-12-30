@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:09:42+08:00",
+  "generatedAt": "2026-12-30T22:00:50+08:00",
   "rankBy": "tradeValue",
   "description": "Top 20 listed ETFs and top 20 listed stocks by TWSE trade value.",
   "symbols": [
@@ -13,7 +13,7 @@
       "rank": 1,
       "latestClose": 91.5,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00919",
@@ -25,7 +25,7 @@
       "rank": 2,
       "latestClose": 26.37,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "009816",
@@ -37,7 +37,7 @@
       "rank": 3,
       "latestClose": 13.38,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "0056",
@@ -49,7 +49,7 @@
       "rank": 4,
       "latestClose": 45.76,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00878",
@@ -61,7 +61,7 @@
       "rank": 5,
       "latestClose": 28.42,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "0052",
@@ -73,7 +73,7 @@
       "rank": 6,
       "latestClose": 53.45,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "006208",
@@ -85,7 +85,7 @@
       "rank": 7,
       "latestClose": 205.9,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00929",
@@ -97,7 +97,7 @@
       "rank": 8,
       "latestClose": 23.35,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00918",
@@ -109,7 +109,7 @@
       "rank": 9,
       "latestClose": 28.12,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00830",
@@ -121,7 +121,7 @@
       "rank": 10,
       "latestClose": 71.25,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00927",
@@ -133,7 +133,7 @@
       "rank": 11,
       "latestClose": 29.29,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00881",
@@ -145,7 +145,7 @@
       "rank": 12,
       "latestClose": 38.33,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00935",
@@ -157,7 +157,7 @@
       "rank": 13,
       "latestClose": 44.57,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00891",
@@ -169,7 +169,7 @@
       "rank": 15,
       "latestClose": 27.75,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00662",
@@ -181,7 +181,7 @@
       "rank": 16,
       "latestClose": 23.65,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00947",
@@ -193,7 +193,7 @@
       "rank": 17,
       "latestClose": 28.3,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00875",
@@ -205,7 +205,7 @@
       "rank": 18,
       "latestClose": 78.7,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00892",
@@ -217,7 +217,7 @@
       "rank": 19,
       "latestClose": 28.95,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00713",
@@ -229,7 +229,7 @@
       "rank": 20,
       "latestClose": 58.3,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "00940",
@@ -241,7 +241,7 @@
       "rank": 21,
       "latestClose": 11.55,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2330",
@@ -253,7 +253,7 @@
       "rank": 1,
       "latestClose": 2175.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2454",
@@ -265,7 +265,7 @@
       "rank": 2,
       "latestClose": 3720.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "1303",
@@ -277,7 +277,7 @@
       "rank": 3,
       "latestClose": 194.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "3189",
@@ -289,7 +289,7 @@
       "rank": 4,
       "latestClose": 395.5,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2464",
@@ -301,7 +301,7 @@
       "rank": 5,
       "latestClose": 203.5,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "6213",
@@ -313,7 +313,7 @@
       "rank": 6,
       "latestClose": 432.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "3037",
@@ -325,7 +325,7 @@
       "rank": 7,
       "latestClose": 631.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2308",
@@ -337,7 +337,7 @@
       "rank": 8,
       "latestClose": 1090.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2383",
@@ -349,7 +349,7 @@
       "rank": 9,
       "latestClose": 3415.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "7765",
@@ -361,7 +361,7 @@
       "rank": 10,
       "latestClose": 777.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "3443",
@@ -373,7 +373,7 @@
       "rank": 11,
       "latestClose": 6855.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2313",
@@ -385,7 +385,7 @@
       "rank": 12,
       "latestClose": 186.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "3661",
@@ -397,7 +397,7 @@
       "rank": 13,
       "latestClose": 3920.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2408",
@@ -409,7 +409,7 @@
       "rank": 14,
       "latestClose": 283.5,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2379",
@@ -421,7 +421,7 @@
       "rank": 15,
       "latestClose": 917.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "3017",
@@ -433,7 +433,7 @@
       "rank": 16,
       "latestClose": 2440.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "4958",
@@ -445,7 +445,7 @@
       "rank": 17,
       "latestClose": 269.5,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "3653",
@@ -457,7 +457,7 @@
       "rank": 18,
       "latestClose": 5570.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "3008",
@@ -469,7 +469,7 @@
       "rank": 19,
       "latestClose": 4210.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     },
     {
       "symbol": "2345",
@@ -481,7 +481,7 @@
       "rank": 20,
       "latestClose": 1705.0,
       "latestDate": "2026-12-30",
-      "updatedAt": "2026-12-30T20:09:27+08:00"
+      "updatedAt": "2026-12-30T22:00:31+08:00"
     }
   ]
 }
